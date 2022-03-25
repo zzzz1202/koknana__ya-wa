@@ -4,7 +4,7 @@ $schema: Dialog
   标题: 对话标题
 
   人物列表:
-    - 姓名: 毛毛  #第一个人物昵称
+    - 姓名: 若木娘  #第一个人物昵称
       地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: 大乾  #第二个人物昵称
