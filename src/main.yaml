@@ -46,12 +46,12 @@ $schema: Dialog
           - 嘿嘿，看来日剧没有少看嘛~这句话在日文写就是【<ruby><rb>やめて</rb><rt>ya me te</rt></ruby>】  
           - |
             这3个假名中的首个假名，也是我们今天要教的的第一个假名【や】。它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/8gLNiGi40lrbcf1h7cYdv.webp.gif" controls autoplay/>
+            <img src="https://static.cleword.cn/uploads/56f2bf03/8gLNiGi40lrbcf1h7cYdv.webp.gif"height="200" width="200">
           - |
             这个假名读作【ya】。来源于汉字中的【也】。不过发音更偏向于和【呀】相似。可以用【呀】这个汉字来记忆【や】。
           - |
             假名【や】还有相对应的片假名【ヤ】。它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/U2cG9v86-SuqDA1lXyRxm.webp.gif" controls autoplay/>
+            <img src="https://static.cleword.cn/uploads/56f2bf03/U2cG9v86-SuqDA1lXyRxm.webp.gif"height="200" width="200">
           - 这个假名和【や】相同都是来源与汉字中的【安】。但同样发音更偏向于和【呀】相似。可以用【呀】这个汉字来记忆【ヤ】。
 
     - 发言:
@@ -78,10 +78,10 @@ $schema: Dialog
         说:
          - |
            别急嘛，这就給你讲一下【や】行在【う】段上的假名是什么。是【ゆ】。这也是我们今天要学的第二个假名。它的笔顺如图所示:
-           <video src="https://static.cleword.cn/uploads/56f2bf03/evIOcrP9mIkq8d4iQ8c6K.webp.gif" controls autoplay/>
+           <img src="https://static.cleword.cn/uploads/56f2bf03/evIOcrP9mIkq8d4iQ8c6K.webp.gif"height="200" width="200">
          - |
            这个假名读作【yu】。来源于汉字中的【由】。可以通过这个汉字来记忆【ゆ】。同样的，假名【ゆ】也有相对应的片假名【ユ】。它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/cdNBz1_O5fqCCZPrdNY07.webp.gif" controls autoplay/>
+           <img src="https://static.cleword.cn/uploads/56f2bf03/cdNBz1_O5fqCCZPrdNY07.webp.gif"height="200" width="200">
 
     - 发言:
         谁: 我
@@ -97,11 +97,11 @@ $schema: Dialog
         说:
           - 很好!那么我们来讲下一个假名【よ】。
           - |
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/Kl7m_tSMVzVjw92gGp-PV.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/Kl7m_tSMVzVjw92gGp-PV.webp.gif"height="200" width="200">
             这个假名读作【yo】。来源于汉字中的【与】。但是它的发音更加偏向于【哟】。因此可以通过【与】的写法和【哟】的读音来记忆【よ】。
             同样的，假名【よ】也有相对应得片假名【ヨ】。
           - |
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/7MnSXhpMOZS6Bp4_yZxos.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/7MnSXhpMOZS6Bp4_yZxos.webp.gif"height="200" width="200">
             它和【よ】一样也是来源于汉字中的【与】。但是它们的写法不同，所以要注意区别记忆【ヨ】。
 
     - 发言:
@@ -115,11 +115,11 @@ $schema: Dialog
           - 那么接下来我们讲【わ】行上的假名。该行在【い】【う】【え】段上的假名都和【あ】行上的一样，所以该行其实就只有两个假名。
             第一个就是【わ】，读作【wa】。【わ】演变自草书写法的【和】，仔细一看两个字真的很像呢!读音上可以和【和室】这个词一起记忆，【和室】日文念作【<ruby><rb>わしつ</rb><rt>wa shi tsu</rt></ruby>】。
           - | 
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/yk-UhgAqh5NJI4lttoHlX.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/yk-UhgAqh5NJI4lttoHlX.webp.gif"height="200" width="200">
           - |
             它的对应片假名是【ワ】和平假名的【わ】同样来自【和】这个字，所以记忆上应该比较容易!另外【葡萄酒】的日文是【<ruby><rb>ワイン</rb><rt>wa i n</rt></ruby>】。学会这个字后未来去日本的西餐厅点餐肯定会更得心应手! 
           - |
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/PaTGijTrH_gQFG1dUA3Mm.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/PaTGijTrH_gQFG1dUA3Mm.webp.gif"height="200" width="200">
 
     - 发言:
         谁: 我
@@ -131,12 +131,17 @@ $schema: Dialog
         说:
           - 不错吧。好，我们接下来学最后一个假名【を】，读作【wo】。【を】来源于草书写法的【远】。要注意这个字除了笔画比较复杂外，读音上也很特别!虽然属于[わ]行，罗马拼音也拼作【wo】，但读音其实跟【あ】的【お】是一样的，大家要特别小心喔!
           - |
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/3Cw2sqSNCf-_-xZaPvJ8k.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/3Cw2sqSNCf-_-xZaPvJ8k.webp.gif"height="200" width="200">
           - |
             对应的片假名则是【ヲ】减省自【在乎】的【乎】这个字。虽然平时比较不容易看到，但他跟片假名的【フ】只差了一横!大家在学习时要注意两字的差异!另外，片假名【ヲ】很少使用唷。
           - |
-            它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/676KAEqbUKA3XYMXFx6UV.webp.gif" controls autoplay/>
+            它的笔顺如图所示:<img src="https://static.cleword.cn/uploads/56f2bf03/676KAEqbUKA3XYMXFx6UV.webp.gif"height="200" width="200">
 
+    - 发言:
+        谁: 我
+        说:
+          - 哈哈哈!我会记住的。 
+            
     - 发言:
         谁: 若木娘
         说:
