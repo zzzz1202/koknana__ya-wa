@@ -80,13 +80,14 @@ $schema: Dialog
           - 别急嘛，这就給你讲一下【や】行在【う】段上的假名是什么。是【ゆ】。这也是我们今天要学的第二个假名。
           - |
           - 它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/evIOcrP9mIkq8d4iQ8c6K.webp.gif" controls autoplay/>
+        <video src="https://static.cleword.cn/uploads/56f2bf03/evIOcrP9mIkq8d4iQ8c6K.webp.gif" controls autoplay/>
           - 这个假名读作【yu】。来源于汉字中的【由】。可以通过这个汉字来记忆【ゆ】。
           - 同样的，假名【ゆ】也有相对应的片假名【ユ】。
           - |
-          - 它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/cdNBz1_O5fqCCZPrdNY07.webp.gif" controls autoplay/>
-          - 它和【】一样也是来源于汉字中的【由】。但是它们的写法不一样，所以要注意区别记忆【ユ】。
+          -它的笔顺如图所示 :<video src="https://static.cleword.cn/uploads/56f2bf03/cdNBz1_O5fqCCZPrdNY07.webp.gif" controls autoplay/>
+          - |
+          -它和【ゆ】一样也是来源于汉字中的【由】。
+          -但是它们的写法不一样。所以要注意区别记忆【ユ】。
 
     - 发言:
         谁: 我
@@ -102,13 +103,11 @@ $schema: Dialog
         说:
           - 很好!那么我们来讲最后一个假名【よ】。
           - |
-          - 它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/Kl7m_tSMVzVjw92gGp-PV.webp.gif" controls autoplay/>
+          - 它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/Kl7m_tSMVzVjw92gGp-PV.webp.gif" controls autoplay/>
           - 这个假名读作【yo】。来源于汉字中的【与】。但是它的发音更加偏向于【哟】。因此可以通过【与】的写法和【哟】的读音来记忆【よ】。
           - 同样的，假名【よ】也有相对应得片假名【ヨ】。
           - |
-          - 它的笔顺如图所示:
-            <video src="https://static.cleword.cn/uploads/56f2bf03/7MnSXhpMOZS6Bp4_yZxos.webp.gif
+          - 它的笔顺如图所示:<video src="https://static.cleword.cn/uploads/56f2bf03/7MnSXhpMOZS6Bp4_yZxos.webp.gif" controls autoplay/>
           - 它和【よ】一样也是来源于汉字中的【与】。但是它们的写法不同，所以要注意区别记忆【ヨ】。
 
     - 发言:
