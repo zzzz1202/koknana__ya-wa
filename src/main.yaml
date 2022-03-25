@@ -32,7 +32,6 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  
         说:
-          - |
           - 好，在介绍第一个假名之前，我想给你听一段日语，想必你非常熟悉~
             <audio src="https://static.cleword.cn/uploads/56f2bf03/wQ7fZ6lCqeIapWjLq4YWx.aac" controls/>
             
