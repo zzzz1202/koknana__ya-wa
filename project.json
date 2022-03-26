@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "《日语课堂 - 50音 -「や」「わ」行》",
+  "description": "《日语课堂 - 50音 -「や」「わ」行》",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "《日语课堂 - 50音 -「や」「わ」行》",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/56f2bf03/XJ1EwOZMJo-CyHEfbhm4k.webp.gif"
 }
